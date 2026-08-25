@@ -5,6 +5,11 @@ app_description = "gate entry"
 app_email = "nikhil@aitsind.com"
 app_license = "mit"
 
+
+override_doctype_class = {
+    "Leave Application": "gate_entry.overrides.leave_application.CustomLeaveApplication"
+}
+
 # Apps
 # ------------------
 
